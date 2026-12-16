@@ -1,6 +1,8 @@
-![Mohamed Ayman · Computer Science at HTI · Class of 2028](./portfolio-header.svg)
+![Mohamed Ayman — Software Engineering, Data Science and Networking — Co-Leader & Head of HR at ICPC HTI](./header.webp)
 
-I'm a third-year **Computer Science student at Higher Technological Institute (HTI)**, graduating in **2028**. I build Python apps, analyze data and test how networks behave when a link goes down. I co-lead ICPC HTI and head its HR team.
+I'm a third-year **Computer Science student at Higher Technological Institute (HTI)**, graduating in **2028**. My projects explore how to spot customers at risk of leaving, understand why a classifier makes mistakes, and keep a campus network connected when a link fails.
+
+I co-lead **ICPC HTI** and head its HR team. I also contribute to the software team at **SailFish ROV** and the HR team at **Paradox**.
 
 I'm open to internships, junior roles and freelance projects. [Email me](mailto:ma1641379@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-ayman-2036413a5)
 
