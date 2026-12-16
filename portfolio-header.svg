@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="234" viewBox="0 0 1080 234">
+<defs>
+<linearGradient id="bg"><stop stop-color="#09162c"/><stop offset="1" stop-color="#10384a"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.4" fill="#8de3e8" opacity=".24"/></pattern>
+</defs>
+<rect width="1080" height="234" rx="20" fill="url(#bg)"/>
+<rect x="635" width="430" height="234" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="48" y="113" fill="#f6fbff" font-size="57" font-weight="700" letter-spacing="-2">Mohamed Ayman</text>
+<text x="51" y="163" fill="#70ebd8" font-size="25">Data Science &amp; Networking</text>
+</g>
+<g fill="none" stroke-linejoin="round">
+<path d="M684 156L780 60 900 156 996 60M780 60H996M780 60L804 180 996 60" stroke="#5788a4" stroke-width="2"/>
+<path d="M684 156L804 180 900 156 996 60" stroke="#57ead1" stroke-width="5"/>
+</g>
+<g fill="#0c273d" stroke="#6bf2d5" stroke-width="5">
+<circle cx="684" cy="156" r="10"/><circle cx="804" cy="180" r="10"/><circle cx="900" cy="156" r="10"/><circle cx="996" cy="60" r="10"/><circle cx="780" cy="60" r="10" stroke="#94b8dc"/>
+</g></svg>
