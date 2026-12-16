@@ -1,6 +1,6 @@
 ![Mohamed Ayman — Software Engineering, Data Science and Networking — Co-Leader & Head of HR at ICPC HTI](./header.webp)
 
-I'm a third-year **Computer Science student at Higher Technological Institute (HTI)**, graduating in **2028**. My projects explore how to spot customers at risk of leaving, understand why a classifier makes mistakes, and keep a campus network connected when a link fails.
+I build Python applications, evaluate machine learning models and simulate network failures. My projects explore how to identify customers at risk of leaving, explain classification errors and keep a campus network connected when a link fails.
 
 I co-lead **ICPC HTI** and head its HR team. I also contribute to the software team at **SailFish ROV** and the HR team at **Paradox**.
 
@@ -42,7 +42,9 @@ A support vector machine classified **357 of 360** test images correctly. Two of
 
 **Competitive programming** · ICPC contestant and Codeforces Specialist
 
-## Learning
+## Education and training
+
+**Computer Science · Higher Technological Institute (HTI)** · Expected graduation 2028
 
 I'm studying for **Cisco CCNA** and practicing VLANs, OSPF and gateway redundancy in Packet Tracer. I'm also exploring cloud infrastructure and business intelligence.
 
