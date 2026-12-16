@@ -12,15 +12,15 @@ Explore churn patterns in an interactive dashboard, then enter a customer profil
 
 **Python** · **Streamlit** · **Plotly** · **scikit-learn**
 
-### [Campus network failover](https://github.com/MohamedAyman-Devs/MohamedAyman-Devs/tree/main/projects/link-failover)
+### [Campus network failover](https://github.com/MohamedAyman-Devs/Campus-OSPF-Failover)
 
 What happens when a campus loses a link? A shortest-path simulation tests all six outages. Five preserve connectivity, while one exposes a shared point of failure upstream of both core routers.
 
-**Python** · **Dijkstra’s algorithm** · **Routing**
+[Cisco Packet Tracer lab](https://github.com/MohamedAyman-Devs/Campus-OSPF-Failover/tree/main/packet-tracer) · **OSPF** · **Python** · **Dijkstra’s algorithm**
 
-### [Handwritten digit recognition](https://github.com/MohamedAyman-Devs/MohamedAyman-Devs/tree/main/projects/digit-errors)
+### [Handwritten digit recognition](https://github.com/MohamedAyman-Devs/Handwritten-Digit-Recognition)
 
-A support vector machine classified **357 of 360** test images correctly. The error gallery shows why the confusion matrix is worth a closer look. Two of the three mistakes involved the same pair of digits.
+A support vector machine classified **357 of 360** test images correctly. The error gallery shows why the confusion matrix is worth a closer look. The classifier read two handwritten eights as ones.
 
 **scikit-learn** · **Matplotlib** · **Error analysis**
 
