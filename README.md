@@ -1,6 +1,6 @@
 ![Mohamed Ayman · Computer Science at HTI · Class of 2028](./portfolio-header.svg)
 
-I'm a third-year **Computer Science student at Higher Technological Institute (HTI)**, graduating in **2028**. I build Python apps, analyze data and test how networks behave when a link goes down. I also work on embedded systems and software with SailFish ROV.
+I'm a third-year **Computer Science student at Higher Technological Institute (HTI)**, graduating in **2028**. I build Python apps, analyze data and test how networks behave when a link goes down. I co-lead ICPC HTI and head its HR team.
 
 I'm open to internships, junior roles and freelance projects. [Email me](mailto:ma1641379@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-ayman-2036413a5)
 
@@ -30,11 +30,15 @@ A support vector machine classified **357 of 360** test images correctly. Two of
 
 **scikit-learn · Matplotlib · Model evaluation**
 
-## Teams and competitions
+## Leadership and team roles
 
-- **SailFish ROV** — Embedded systems and software team member.
-- **ICPC HTI** — ICPC contestant and HR team member.
-- **Codeforces** — Specialist.
+| Team | Role |
+| --- | --- |
+| **ICPC HTI** | Co-Leader & Head of HR |
+| **Paradox** | HR Team Member |
+| **SailFish ROV** | Software Team Member |
+
+**Competitive programming** · ICPC contestant and Codeforces Specialist
 
 ## Learning
 
