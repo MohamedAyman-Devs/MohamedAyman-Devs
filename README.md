@@ -1,34 +1,44 @@
-![Mohamed Ayman • Data Science and Networking](./portfolio-header.svg)
+![Mohamed Ayman · Computer Science at HTI · Class of 2028](./portfolio-header.svg)
 
-I'm a Computer Science student at **Higher Technological Institute (HTI)**. I build tools to explore customer behavior and study how networks handle failures. I’m looking for internship opportunities in data science and networking.
+I'm a third-year **Computer Science student at Higher Technological Institute (HTI)**, graduating in **2028**. I build Python apps, analyze data and test how networks behave when a link goes down. I also work on embedded systems and software with SailFish ROV.
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-ayman-2036413a5) · [Email](mailto:ma1641379@gmail.com) · [Projects](#selected-projects)
+I'm open to internships, junior roles and freelance projects. [Email me](mailto:ma1641379@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-ayman-2036413a5)
 
 ## Selected projects
 
 ### [ChurnIQ · Telecom customer analytics](https://github.com/MohamedAyman-Devs/Telecom-Customer-Churn-Prediction)
 
-Explore churn patterns in an interactive dashboard, then enter a customer profile to see a logistic regression prediction.
+What does 73.5% accuracy hide? A model that predicts every customer will stay scores that high while missing everyone who leaves. In a separate benchmark, logistic regression caught **54.8% of churners**. The Streamlit app lets you explore 7,043 records and try a customer profile.
 
-**Python** · **Streamlit** · **Plotly** · **scikit-learn**
+[View the dashboard screenshot](https://github.com/MohamedAyman-Devs/Telecom-Customer-Churn-Prediction/blob/main/dashboard.webp) · [Reproduce the benchmark](https://github.com/MohamedAyman-Devs/Telecom-Customer-Churn-Prediction/blob/main/evaluate_baseline.py)
+
+**Python · pandas · Plotly · Streamlit · scikit-learn**
 
 ### [Campus network failover](https://github.com/MohamedAyman-Devs/Campus-OSPF-Failover)
 
-What happens when a campus loses a link? A shortest-path simulation tests all six outages. Five preserve connectivity, while one exposes a shared point of failure upstream of both core routers.
+Two core routers share a single connection to the ISP. The Python simulation shows that the campus stays connected in **five of six** single-link outages. The Cisco lab lets you disable each link and compare the resulting OSPF route with the model.
 
-[Cisco Packet Tracer lab](https://github.com/MohamedAyman-Devs/Campus-OSPF-Failover/tree/main/packet-tracer) · **OSPF** · **Python** · **Dijkstra’s algorithm**
+[Open the Packet Tracer lab](https://github.com/MohamedAyman-Devs/Campus-OSPF-Failover/tree/main/packet-tracer) · [Inspect the routing algorithm](https://github.com/MohamedAyman-Devs/Campus-OSPF-Failover/blob/main/routes.py)
+
+**Cisco Packet Tracer · OSPF · Python · Dijkstra’s algorithm**
 
 ### [Handwritten digit recognition](https://github.com/MohamedAyman-Devs/Handwritten-Digit-Recognition)
 
-A support vector machine classified **357 of 360** test images correctly. The error gallery shows why the confusion matrix is worth a closer look. The classifier read two handwritten eights as ones.
+A support vector machine classified **357 of 360** test images correctly. Two of the three mistakes were handwritten eights classified as ones. The error gallery puts the original images beside the predictions.
 
-**scikit-learn** · **Matplotlib** · **Error analysis**
+[See the three errors](https://github.com/MohamedAyman-Devs/Handwritten-Digit-Recognition/blob/main/errors.png) · [Run the experiment](https://github.com/MohamedAyman-Devs/Handwritten-Digit-Recognition/blob/main/evaluate.py)
 
-## Beyond the projects
+**scikit-learn · Matplotlib · Model evaluation**
 
-- **Networking** — Studying for Cisco CCNA and practicing VLANs, OSPF and gateway redundancy in Packet Tracer.
-- **Competitive programming** — Codeforces Specialist, ICPC contestant and HR member at ICPC HTI.
-- **Robotics** — Embedded systems and software team member at SailFish ROV.
+## Teams and competitions
+
+- **SailFish ROV** — Embedded systems and software team member.
+- **ICPC HTI** — ICPC contestant and HR team member.
+- **Codeforces** — Specialist.
+
+## Learning
+
+I'm studying for **Cisco CCNA** and practicing VLANs, OSPF and gateway redundancy in Packet Tracer. I'm also exploring cloud infrastructure and business intelligence.
 
 <details>
 <summary>Courses and certificates</summary>
